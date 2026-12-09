@@ -1,1 +1,18 @@
+# Environnements virtuels
 env/
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Configuration locale
+.env
+
+# CSV généré par le programme
+csv/prix_extraits.csv
