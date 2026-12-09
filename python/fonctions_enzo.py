@@ -77,40 +77,37 @@ def recherche_stations_proches(stations, latitude, longitude, rayon):
     return stations_proches
 
 
+if __name__ == "__main__":
+    stations_test = [
+        {
+            "id": 1,
+            "latitude": 46.1603,
+            "longitude": -1.1511
+        },
+        {
+            "id": 2,
+            "latitude": 46.1700,
+            "longitude": -1.1400
+        },
+        {
+            "id": 3,
+            "latitude": 48.8566,
+            "longitude": -1.3522
+        }
+    ]
 
+    # Position GPS de l'utilisateur.
+    latitude = 46.1603
+    longitude = -1.1511
 
+    # Rayon de recherche en kilomètres.
+    rayon = 1000
 
+    # Recherche des stations à proximité.
+    resultat = recherche_stations_proches(
+        stations_test, latitude, longitude, rayon
+    )
 
-stations_test = [
-    {
-        "id": 1,
-        "latitude": 46.1603,
-        "longitude": -1.1511
-    },
-    {
-        "id": 2,
-        "latitude": 46.1700,
-        "longitude": -1.1400
-    },
-    {
-        "id": 3,
-        "latitude": 48.8566,
-        "longitude": -1.3522
-    }
-]
-
-# Position GPS de l'utilisateur.
-latitude = 46.1603
-longitude = -1.1511
-
-# Rayon de recherche en kilomètres.
-rayon = 1000
-
-# Recherche des stations à proximité.
-resultat = recherche_stations_proches(
-    stations_test, latitude, longitude, rayon
-)
-
-# Affichage des résultats.
-for station in resultat:
-    print("Station", station["id"], ":", station["distance"], "km")
+    # Affichage des résultats.
+    for station in resultat:
+        print("Station", station["id"], ":", station["distance"], "km")
