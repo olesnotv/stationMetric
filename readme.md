@@ -26,16 +26,15 @@ L'objectif va être de traiter les données de façon à ce que l'on puisse comp
 ### Fonctionnalitées
 | Tâches | Membre | Date de début de la tâche |
 |-|-|-|
-| Placement de la station sur une carte | Hugo |
-| Affichage des carburants | Hugo |
-| Affichage du prix des carburants | Hugo |
+| Récupération des carburants | Hugo |
+| Récupération du prix des carburants | Hugo |
 | Statistique des prix | Hugo |
 | Classement des stations | Hugo |
 | Classification tarifaire | Hugo |
 | Comparaison par département | Hugo |
 | Comparaison par régions | Hugo |
 | Fiabilité des prix | Hugo |
-| ------------------ | ---- | --------
+| ------------------ | ---- | -------- |
 | Calcul des distances GPS | Enzo |
 | Recherche par proximité | Enzo |
 | Recherche par rayon | Enzo |
@@ -43,3 +42,12 @@ L'objectif va être de traiter les données de façon à ce que l'on puisse comp
 | Automates 24h/24 | Enzo |
 | Ruptures de carburant | Enzo |
 | Analyse des services | Enzo |
+
+### Fonctionnalitées secondaire (bonus)
+| Tâches | Membre | Date de début de la tâche |
+|-|-|-|
+| Placement de la station sur une carte | Hugo |
+| Affichage des carburants | Hugo |
+| Affichage du prix des carburants | Hugo |
+| ------------------ | ---- | -------- |
+| Création de l'interface graphique | Enzo |
